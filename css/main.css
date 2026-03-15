@@ -1,0 +1,56 @@
+/********************
+* RESET
+********************/
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/********************
+* VARIABLES
+********************/
+
+:root {
+    /* Colours */
+    --black: #1c232b;
+    --cream: #f2eae2;
+    --grey: #6c7289;
+    --white: #fff;
+    --green-500: #3d8168;
+    --green-700: #1a4032;
+    /* Fonts */
+    --font-fs-100: 0.75rem /* 12px */;
+    --font-fs-200: 0.8125rem /* 13px */;
+    --font-fs-300: 0.875rem /* 14px */;
+    --font-fs-400: 2rem /* 32px */;
+    /* Spacing */
+    --spacing-100: 0.5rem /* 8px */;
+    --spacing-200: 1rem /* 16px */;
+    --spacing-300: 1.5rem /* 24px */;
+    --spacing-400: 2rem /* 32px */;
+    --spacing-500: 2.5rem /* 48px */;
+}
+
+/********************
+* FOOTER
+********************/
+
+.footer-main {
+    margin-bottom: 1rem;
+}
+
+.attribution {
+    font-size: 0.75rem;
+}
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
