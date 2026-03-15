@@ -26,6 +26,15 @@
     box-sizing: border-box;
 }
 
+html,
+body {
+    height: 100%;
+}
+
+button {
+    font-family: inherit;
+}
+
 img {
     max-width: 100%;
     display: block;
@@ -43,17 +52,87 @@ img {
     --white: #fff;
     --green-500: #3d8168;
     --green-700: #1a4032;
-    /* Fonts */
+    /* Font sizes */
     --font-fs-100: 0.75rem /* 12px */;
     --font-fs-200: 0.8125rem /* 13px */;
     --font-fs-300: 0.875rem /* 14px */;
     --font-fs-400: 2rem /* 32px */;
+    /* Font weights */
+    --font-fw-regular: 400;
+    --font-fw-bold: 700;
     /* Spacing */
     --spacing-100: 0.5rem /* 8px */;
     --spacing-200: 1rem /* 16px */;
     --spacing-300: 1.5rem /* 24px */;
     --spacing-400: 2rem /* 32px */;
     --spacing-500: 2.5rem /* 48px */;
+}
+
+/********************
+* BASE
+********************/
+
+body {
+    font-family: "montserrat", sans-serif;
+    font-weight: var(--font-fw-regular);
+    color: var(--grey);
+    letter-spacing: 0;
+}
+
+/********************
+* PRODUCT CARD
+********************/
+
+.product-card-category {
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    line-height: 120%;
+    font-size: var(--font-fs-100);
+}
+
+.product-card-heading {
+    font-family: "fraunces";
+    font-weight: var(--font-fw-bold);
+    color: var(--black);
+    line-height: 100%;
+}
+
+.body-copy {
+    font-size: var(--font-fs-300);
+    line-height: 160%;
+}
+
+.product-card-price {
+    font-family: "fraunces";
+    font-size: var(--font-fs-400);
+    font-weight: var(--font-fw-bold);
+    color: var(--green-500);
+}
+
+.product-card-original-price {
+    font-size: var(--font-fs-200);
+}
+
+.flex-group {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.btn {
+    border: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: var(--spacing-100);
+    background-color: var(--green-500);
+    color: var(--white);
+    font-weight: var(--font-fw-bold);
+    font-size: var(--font-fs-300);
+    padding-block: 1.09375rem;
+    border-radius: 8px;
 }
 
 /********************
