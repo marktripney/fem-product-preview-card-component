@@ -75,6 +75,7 @@ img {
 body {
     font-family: "montserrat", sans-serif;
     font-weight: var(--font-fw-regular);
+    background-color: var(--cream);
     color: var(--grey);
     letter-spacing: 0;
 }
@@ -83,11 +84,20 @@ body {
 * PRODUCT CARD
 ********************/
 
+.product-card {
+    background-color: var(--white);
+}
+
 .product-card-category {
     text-transform: uppercase;
     letter-spacing: 5px;
     line-height: 120%;
     font-size: var(--font-fs-100);
+    margin-bottom: var(--spacing-300);
+}
+
+.product-card-content {
+    padding: var(--spacing-400);
 }
 
 .product-card-heading {
@@ -95,11 +105,17 @@ body {
     font-weight: var(--font-fw-bold);
     color: var(--black);
     line-height: 100%;
+    margin-bottom: var(--spacing-300);
 }
 
 .body-copy {
     font-size: var(--font-fs-300);
     line-height: 160%;
+    padding-bottom: var(--spacing-300);
+}
+
+.product-card-pricing {
+    padding-bottom: var(--spacing-300);
 }
 
 .product-card-price {
